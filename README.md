@@ -24,9 +24,11 @@
 | **[voicetype](https://github.com/Suryansh06T/voicetype)** | Low-latency voice typing for Hyprland + Waybar: cloud transcription with a local `whisper.cpp`/Vulkan fallback. |
 | **[obsidian-export](https://github.com/Suryansh06T/obsidian-export)** | Compile a hierarchy of Obsidian notes into one typeset LaTeX/PDF document with citations, figures and live watch mode. |
 | **[obsidian-supermaven](https://github.com/Suryansh06T/obsidian-supermaven)** | Unofficial Supermaven AI inline-completion plugin for Obsidian desktop. |
+| **[obsidian-snippets](https://github.com/Suryansh06T/obsidian-snippets)** | Fuzzel snippet picker for Obsidian on Wayland — expands linked notes and pastes with `wl-copy` + `wtype`. |
 | **[PloMatO](https://github.com/Suryansh06T/PloMatO)** | Origin-style publication plots from ODS spreadsheets or Markdown tables with Matplotlib. |
 | **[Md-Analyser](https://github.com/Suryansh06T/Md-Analyser)** | Tracks an Obsidian vault as a graph — notes, links, orphans and atomicity — with SQLite history and a Plotly dashboard. |
 | **[Webmoire](https://suryansh06t.github.io/Webmoire/)** | Interactive ASP211.1 Statistical Mechanics notes, built from Markdown with Pandoc + MathJax. |
+| **[Statistical-Mechanics-Notes](https://github.com/Suryansh06T/Statistical-Mechanics-Notes)** | Markdown + LaTeX source notes for ASP211.1 Statistical Mechanics. |
 | **[Petrichor](https://suryansh06t.github.io/Petrichor-The-ECS-Club/)** | Science-day experiment showcase by the ECS Club at IISER Tirupati. |
 
 ## Toolbox
